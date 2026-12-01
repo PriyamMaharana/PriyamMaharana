@@ -25,10 +25,10 @@
 
 Backend software engineer transitioning into the **SAP ecosystem**, currently undergoing intensive, hands-on training in **SAP Fiori, ABAP RESTful Application Programming Model (RAP), and SAP Business Technology Platform (BTP)**. I bring real production experience — architecting backend systems, building automation pipelines, and shipping software for a live client — into how I approach SAP development: not just syntax, but system design, data modeling, and reliability.
 
-- 🎓 MCA graduate (T. John College, Autonomous) — coursework in Distributed Systems, Advanced Data Management, Machine Learning, and Cloud Computing
-- 🛠️ Currently training in **SAP BTP, ABAP RAP & Fiori** at Emax Technologies, building List Report apps and CDS-based data models from scratch
+- 💼 Working as an **Associate Consultant**
+- 🛠️ Trained in **SAP BTP, ABAP RAP & Fiori** at Emax Technologies, building List Report apps and CDS-based data models from scratch
 - 💼 Prior freelance experience delivering a full backend automation system end-to-end for a real manufacturing client — the same engineering discipline I'm now applying to enterprise SAP implementations
-- 📚 Actively deepening my grasp of Core Data Services (CDS), Virtual Data Models (VDM), OData, and Side-by-Side Extensions
+- 📚 Actively deepening my grasp of Core ABAP & Fiori Elements along with OData, and Side-by-Side Extensions
 
 <br>
 
