@@ -176,11 +176,11 @@ Backend software engineer transitioning into the **SAP ecosystem**, currently un
 ---
 
 ### 🎯 Currently
-
-- 🔷 &nbsp;Training in **SAP Fiori, ABAP RAP, and SAP BTP** at Emax Technologies — building List Report apps and CDS-based data models
-- 🛠️ &nbsp;Wrapped up a **freelance backend automation project** for a precision-manufacturing client — offline desktop app, OCR pipeline, audit-ready reporting
-- 🎯 &nbsp;Targeting a **SAP Fiori / Backend Integration (BTP, CAP, RAP, OData)** roles
-- 💬 &nbsp;Ask me about **SAP Fiori Elements, CDS Views, ABAP RAP, OData services, or backend automation pipelines**
+- 🛠️ &nbsp;Working as **Associate Consultant**
+- 🔷 &nbsp;Trained in **SAP Fiori, ABAP RAP, and SAP BTP** at Emax Technologies — building List Report apps, CDS-based data models and Core ABAP knowledge
+- 🎯 &nbsp;Wrapped up a **freelance backend automation project** for a precision-manufacturing client — offline desktop app, OCR pipeline, audit-ready reporting
+<!--- 🎯 &nbsp;Targeting a **SAP Fiori / Backend Integration (BTP, CAP, RAP, OData)** roles -->
+- 💬 &nbsp;Ask me about **SAP Fiori Elements, ABAP RAP, OData services, or backend automation pipelines**
 
 ---
 
